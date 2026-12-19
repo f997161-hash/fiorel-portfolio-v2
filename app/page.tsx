@@ -842,7 +842,7 @@ export default function Home() {
             </div>
 
             <p className="text-xs text-[#AAB8C9]">
-              © {new Date().getFullYear()} KAAFACK ZAMBOU FIOREL.
+              © 2026 KAAFACK ZAMBOU FIOREL.
               Tous droits réservés.
             </p>
 
